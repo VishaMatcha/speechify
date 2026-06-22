@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la ~/.config 2>&1 || echo \"Directory does not exist\")",
+      "Read(//Users/saivishalmatcha/.config/**)"
+    ]
+  }
+}
